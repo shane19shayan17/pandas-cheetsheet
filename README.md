@@ -48,9 +48,6 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 # 3. install what the notebook uses
 pip install pandas numpy matplotlib seaborn jupyterlab
 
-# optional: only needed for section 23 (automatic profiling report)
-pip install ydata-profiling
-
 # 4. open the notebook
 jupyter lab main.ipynb
 ```
@@ -170,8 +167,8 @@ Sections are grouped here by **what you are trying to do**. The number is the se
 |---|---|---|---|
 | 22 | Style | `highlight_max`, `background_gradient`, `format`, `bar` | Making a table easier to read in a notebook or a report |
 | 23 | Profiling | `ProfileReport` | A full automatic report of a DataFrame in one line |
-
 ---
+⚠️ this part (profiling) removed in newer version to see it, back to second commit.
 
 ## ⚡ Quick lookup: task → code
 
@@ -250,12 +247,6 @@ Old `'m'` and `'y'` are removed in new pandas versions. Use `'ME'` (month end) a
 - Text columns use a dedicated `str` dtype instead of `object`.
 
 The notebook was written for pandas 2.x. If you use 3.x, re-run it and watch for warnings.
-</details>
-
-<details>
-<summary><b>6. The notebook writes <code>df2.csv</code> next to itself</b></summary>
-
-Section 2 saves a small CSV in the working folder. Add `df2.csv` to your `.gitignore` if you don't want it in the repo.
 </details>
 
 ---
